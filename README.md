@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0015-3sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0283-move-zeroes) |
@@ -35,5 +36,10 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0242-valid-anagram) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
