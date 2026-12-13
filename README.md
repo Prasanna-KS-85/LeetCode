@@ -7,6 +7,7 @@
 | [0011-container-with-most-water](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0015-3sum) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0283-move-zeroes) |
 ## Two Pointers
@@ -52,4 +53,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
