@@ -42,6 +42,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 ## Trie
@@ -65,4 +66,12 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0643-maximum-average-subarray-i](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0643-maximum-average-subarray-i) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
