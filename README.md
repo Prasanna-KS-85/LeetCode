@@ -78,6 +78,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0020-valid-parentheses) |
+| [0094-binary-tree-inorder-traversal](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -99,4 +100,16 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0141-linked-list-cycle) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
