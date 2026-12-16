@@ -7,6 +7,7 @@
 | [0011-container-with-most-water](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0015-3sum) |
+| [0033-search-in-rotated-sorted-array](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0283-move-zeroes) |
@@ -25,6 +26,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0704-binary-search](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0704-binary-search) |
 ## Sorting
