@@ -11,6 +11,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0283-move-zeroes](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0283-move-zeroes) |
 | [0643-maximum-average-subarray-i](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0643-maximum-average-subarray-i) |
@@ -35,6 +36,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0015-3sum) |
+| [0169-majority-element](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0242-valid-anagram) |
 ## Greedy
@@ -47,6 +49,7 @@
 | [0001-two-sum](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 ## String
@@ -68,6 +71,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 ## Dynamic Programming
 |  |
@@ -130,6 +134,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 ## Heap (Priority Queue)
 |  |
@@ -139,4 +144,8 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Prasanna-KS-85/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
